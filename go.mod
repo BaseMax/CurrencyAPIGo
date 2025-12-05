@@ -8,7 +8,7 @@ require (
 	github.com/go-redis/redis/v9 v9.0.0-beta.2
 	github.com/gomarkdown/markdown v0.0.0-20220905174103-7b278df48cfb
 	github.com/joho/godotenv v1.4.0
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	github.com/unrolled/render v1.5.0
 )
 
